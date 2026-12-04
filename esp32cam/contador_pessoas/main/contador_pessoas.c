@@ -1,8 +1,5 @@
 /**
- * Contador de pessoas com ESP32-CAM (AI-Thinker)
- *  - uma tarefa le a camera (grayscale QVGA), conta entradas/saidas e, se alguem
- *    estiver vendo a pagina, compartilha o quadro com o servidor web
- *  - pagina em http://IP/ mostra a imagem e quantas pessoas ha na sala
+ * Contador de pessoas com ESP32-CAM (AI-Thinker) - Escala 0.20 (64x48)
  */
 
 #include <stdio.h>
@@ -62,11 +59,11 @@ static camera_config_t camera_config = {
     .ledc_channel = LEDC_CHANNEL_0,
 
     .pixel_format = PIXFORMAT_GRAYSCALE,   // 1 byte por pixel
-    .frame_size   = FRAMESIZE_QVGA,        // 320x240 (o contador espera exatamente isto)
-    .jpeg_quality = 12,                    // ignorado em grayscale
+    .frame_size   = FRAMESIZE_QVGA,        // 320x240
+    .jpeg_quality = 12,                    
     .fb_count     = 2,
     .fb_location  = CAMERA_FB_IN_PSRAM,
-    .grab_mode    = CAMERA_GRAB_LATEST,    // sempre entrega o quadro mais recente
+    .grab_mode    = CAMERA_GRAB_LATEST,    
 };
 
 static esp_err_t init_camera(void)
@@ -99,7 +96,6 @@ static const char *motivo_reset(esp_reset_reason_t r)
     }
 }
 
-// Unica tarefa que le a camera: conta e, se houver alguem vendo, publica o quadro.
 static void tarefa_contagem(void *arg)
 {
     while (1) {
@@ -118,7 +114,7 @@ static void tarefa_contagem(void *arg)
                      (unsigned)fb->len);
         }
 
-        esp_camera_fb_return(fb);   // sempre devolver o buffer
+        esp_camera_fb_return(fb);   
     }
 }
 
@@ -137,9 +133,8 @@ void app_main(void)
     contador_init();
     web_stream_init();
 
-    // A contagem comeca ja, mesmo sem Wi-Fi. Fica no nucleo 1; o Wi-Fi usa o nucleo 0.
     xTaskCreatePinnedToCore(tarefa_contagem, "contagem", 6144, NULL, 5, NULL, 1);
 
-    wifi_init_sta();     // bloqueia ate obter IP
+    wifi_init_sta();     
     start_webserver();
 }

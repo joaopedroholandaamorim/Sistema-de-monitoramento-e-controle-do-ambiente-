@@ -1,0 +1,224 @@
+Command: make -j 10 all
+-- Component directory /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/idf_test does not contain a CMakeLists.txt file. No component will be added
+-- Minimal build - OFF
+-- Building ESP-IDF components for target esp32
+NOTICE: 
+Following dependencies have new versions available:
+Dependency "espressif/esp32-camera": "2.1.8" -> "2.1.9"
+Consider running "idf.py update-dependencies" to update your lock file.
+NOTICE: Processing 3 dependencies:
+NOTICE: [1/3] espressif/esp32-camera (2.1.8)
+NOTICE: [2/3] espressif/esp_jpeg (1.3.2)
+NOTICE: [3/3] idf (6.1.0)
+-- ESP-TEE is currently supported only on the esp32c6;esp32h2;esp32c5;esp32c61 SoCs
+-- KCONFIG_REPORT_VERBOSITY not set, using default
+-- Project sdkconfig file /home/joaopedro/Documentos/ufc/semestre_08/instrumetacao/projeto/esp32cam/contador_pessoas/sdkconfig
+-- Compiler supported targets: xtensa-esp-elf
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- App "contador_pessoas" version: e030fa43-dirty
+-- Setting up mbedtls configuration
+-- Linkage type is PUBLIC
+-- Adding linker script /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_system/ld/esp32/memory.ld.in
+--   -> Preprocessing .in script: /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_system/ld/esp32/memory.ld.in
+-- Adding linker script /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_system/ld/esp32/sections.ld.in
+--   -> Preprocessing .in script: /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_system/ld/esp32/sections.ld.in
+--   -> Applying ldgen processing: /home/joaopedro/Documentos/ufc/semestre_08/instrumetacao/projeto/esp32cam/contador_pessoas/build/esp-idf/esp_system/ld/sections.ld.in
+-- Adding linker script /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_rom/esp32/ld/esp32.rom.ld
+-- Adding linker script /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_rom/esp32/ld/esp32.rom.api.ld
+-- Adding linker script /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_rom/esp32/ld/esp32.rom.libgcc.ld
+-- Adding linker script /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/soc/esp32/ld/esp32.peripherals.ld
+-- Adding linker script /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_hal_regi2c/esp32/rom.regi2c.ld
+-- Component idf::esp_trace will be linked with -Wl,--whole-archive
+-- Components: app_trace app_update bootloader bootloader_support bt cmock console cxx driver efuse eps_nrf24l01 esp-tls esp_adc esp_app_format esp_asrc_adapter esp_blockdev esp_blockdev_util esp_bootloader_format esp_coex esp_common esp_driver_ana_cmpr esp_driver_bitscrambler esp_driver_cam esp_driver_cordic esp_driver_dac esp_driver_dma esp_driver_gpio esp_driver_gptimer esp_driver_i2c esp_driver_i2s esp_driver_i3c esp_driver_isp esp_driver_jpeg esp_driver_ledc esp_driver_mcpwm esp_driver_parlio esp_driver_pcnt esp_driver_ppa esp_driver_rmt esp_driver_sd_intf esp_driver_sdio esp_driver_sdm esp_driver_sdmmc esp_driver_sdspi esp_driver_spi esp_driver_touch_sens esp_driver_tsens esp_driver_twai esp_driver_uart esp_driver_usb_serial_jtag esp_eth esp_event esp_gdbstub esp_hal_ana_cmpr esp_hal_ana_conv esp_hal_asrc esp_hal_cam esp_hal_clock esp_hal_cordic esp_hal_dma esp_hal_emac esp_hal_gpio esp_hal_gpspi esp_hal_i2c esp_hal_i2s esp_hal_i3c esp_hal_ieee802154 esp_hal_jpeg esp_hal_lcd esp_hal_ledc esp_hal_mcpwm esp_hal_mspi esp_hal_parlio esp_hal_pcnt esp_hal_pmu esp_hal_ppa esp_hal_regi2c esp_hal_rmt esp_hal_rtc_timer esp_hal_sd esp_hal_security esp_hal_systimer esp_hal_timg esp_hal_touch_sens esp_hal_twai esp_hal_uart esp_hal_usb esp_hal_wdt esp_hid esp_http_client esp_http_server esp_https_ota esp_https_server esp_hw_support esp_lcd esp_libc esp_local_ctrl esp_mm esp_mp9250 esp_netif esp_netif_stack esp_partition esp_phy esp_pm esp_psram esp_ringbuf esp_rom esp_security esp_stdio esp_system esp_timer esp_trace esp_usb_cdc_rom_console esp_wifi espcoredump espressif__esp32-camera espressif__esp_jpeg esptool_py fatfs freertos hal heap http_parser ieee802154 log lwip main mbedtls nvs_flash nvs_sec_provider openthread partition_table perfmon protobuf-c protocomm pthread rt sdmmc soc spi_flash spiffs tcp_transport ulp unity vfs wear_levelling wpa_supplicant xtensa
+-- Component paths: /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/app_trace /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/app_update /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/bootloader /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/bootloader_support /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/bt /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/cmock /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/console /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/cxx /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/driver /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/efuse /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/eps_nrf24l01 /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp-tls /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_adc /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_app_format /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_asrc_adapter /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_blockdev /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_blockdev_util /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_bootloader_format /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_coex /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_common /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_driver_ana_cmpr /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_driver_bitscrambler /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_driver_cam /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_driver_cordic /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_driver_dac /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_driver_dma /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_driver_gpio /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_driver_gptimer /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_driver_i2c /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_driver_i2s /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_driver_i3c /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_driver_isp /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_driver_jpeg /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_driver_ledc /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_driver_mcpwm /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_driver_parlio /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_driver_pcnt /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_driver_ppa /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_driver_rmt /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_driver_sd_intf /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_driver_sdio /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_driver_sdm /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_driver_sdmmc /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_driver_sdspi /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_driver_spi /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_driver_touch_sens /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_driver_tsens /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_driver_twai /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_driver_uart /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_driver_usb_serial_jtag /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_eth /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_event /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_gdbstub /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_hal_ana_cmpr /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_hal_ana_conv /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_hal_asrc /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_hal_cam /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_hal_clock /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_hal_cordic /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_hal_dma /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_hal_emac /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_hal_gpio /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_hal_gpspi /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_hal_i2c /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_hal_i2s /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_hal_i3c /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_hal_ieee802154 /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_hal_jpeg /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_hal_lcd /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_hal_ledc /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_hal_mcpwm /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_hal_mspi /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_hal_parlio /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_hal_pcnt /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_hal_pmu /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_hal_ppa /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_hal_regi2c /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_hal_rmt /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_hal_rtc_timer /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_hal_sd /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_hal_security /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_hal_systimer /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_hal_timg /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_hal_touch_sens /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_hal_twai /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_hal_uart /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_hal_usb /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_hal_wdt /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_hid /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_http_client /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_http_server /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_https_ota /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_https_server /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_hw_support /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_lcd /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_libc /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_local_ctrl /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_mm /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_mp9250 /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_netif /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_netif_stack /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_partition /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_phy /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_pm /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_psram /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_ringbuf /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_rom /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_security /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_stdio /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_system /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_timer /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_trace /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_usb_cdc_rom_console /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esp_wifi /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/espcoredump /home/joaopedro/Documentos/ufc/semestre_08/instrumetacao/projeto/esp32cam/contador_pessoas/managed_components/espressif__esp32-camera /home/joaopedro/Documentos/ufc/semestre_08/instrumetacao/projeto/esp32cam/contador_pessoas/managed_components/espressif__esp_jpeg /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/esptool_py /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/fatfs /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/freertos /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/hal /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/heap /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/http_parser /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/ieee802154 /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/log /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/lwip /home/joaopedro/Documentos/ufc/semestre_08/instrumetacao/projeto/esp32cam/contador_pessoas/main /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/mbedtls /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/nvs_flash /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/nvs_sec_provider /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/openthread /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/partition_table /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/perfmon /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/protobuf-c /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/protocomm /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/pthread /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/rt /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/sdmmc /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/soc /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/spi_flash /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/spiffs /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/tcp_transport /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/ulp /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/unity /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/vfs /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/wear_levelling /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/wpa_supplicant /home/joaopedro/Documentos/ufc/semestre_07/RTOS/esp-idf/components/xtensa
+-- Configuring done (10.3s)
+-- Generating done (1.1s)
+-- Build files have been written to: /home/joaopedro/Documentos/ufc/semestre_08/instrumetacao/projeto/esp32cam/contador_pessoas/build
+[  0%] Built target _project_elf_src
+[  0%] Built target memory_ld_in_preprocess
+[  0%] Built target partition_table_bin
+[  0%] Built target sections_ld_in_preprocess
+[  0%] Built target custom_bundle
+[  0%] Performing build step for 'bootloader'
+[  0%] Built target __idf_esp_https_ota
+[  1%] Built target __idf_esp_http_server
+[  1%] Built target bootloader_memory_ld_in_preprocess
+[  3%] Built target _project_elf_src
+[  3%] Built target bootloader_sections_ld_in_preprocess
+[ 10%] Built target __idf_log
+[  1%] Built target __idf_esp_http_client
+[ 16%] Built target __idf_esp_rom
+[ 18%] Built target __idf_esp_common
+[  2%] Built target __idf_tcp_transport
+[ 26%] Built target __idf_esp_hw_support
+[  3%] Built target __idf_esp_adc
+[ 27%] Built target __idf_esp_system
+[  4%] Built target __idf_esp_driver_i2s
+[ 33%] Built target __idf_efuse
+[  4%] Built target __idf_esp-tls
+[ 50%] Built target __idf_bootloader_support
+[  4%] Built target __idf_http_parser
+[ 53%] Built target __idf_esp_security
+[ 54%] Built target __idf_esp_hal_security
+[  5%] Built target __idf_esp_hal_i2c
+[ 58%] Built target __idf_esp_hal_ana_conv
+[  5%] Built target __idf_esp_gdbstub
+[ 60%] Built target __idf_esp_hal_i2s
+[  6%] Built target __idf_esp_wifi
+[ 63%] Built target __idf_esp_hal_uart
+[  6%] Built target __idf_esp_coex
+[ 65%] Built target __idf_esp_hal_wdt
+[ 67%] Built target __idf_esp_hal_timg
+[ 68%] Built target __idf_micro-ecc
+[ 69%] Built target __idf_esp_bootloader_format
+[ 70%] Built target __idf_spi_flash
+[ 14%] Built target __idf_wpa_supplicant
+[ 71%] Built target __idf_esp_hal_mspi
+[ 72%] Built target __idf_esp_hal_clock
+[ 15%] Built target __idf_esp_netif
+[ 76%] Built target __idf_esp_hal_gpspi
+[ 78%] Built target __idf_esp_hal_pmu
+[ 83%] Built target __idf_esp_hal_gpio
+[ 87%] Built target __idf_hal
+[ 93%] Built target __idf_soc
+[ 24%] Built target __idf_lwip
+[ 95%] Built target __idf_xtensa
+[ 24%] Built target __idf_vfs
+[ 97%] Built target __idf_main
+[ 24%] Built target __idf_esp_phy
+[ 98%] Built target bootloader.elf
+[100%] Built target gen_bootloader_binary
+[ 25%] Built target __idf_nvs_flash
+[100%] Built target gen_project_binary
+[ 25%] Built target __idf_nvs_sec_provider
+Bootloader binary size 0x65f0 bytes. 0xa10 bytes (9%) free.
+[ 26%] Built target __idf_esp_event
+[100%] Built target bootloader_check_size
+[ 27%] Built target __idf_esp_driver_uart
+[100%] Built target app
+[ 27%] No install step for 'bootloader'
+[ 27%] Built target __idf_esp_psram
+[ 27%] Completed 'bootloader'
+[ 27%] Built target __idf_esp_ringbuf
+[ 27%] Built target bootloader
+[ 28%] Built target __idf_esp_timer
+[ 29%] Built target __idf_cxx
+[ 30%] Built target __idf_pthread
+[ 33%] Built target __idf_esp_libc
+[ 34%] Built target __idf_freertos
+[ 38%] Built target __idf_esp_hw_support
+[ 39%] Built target __idf_esp_hal_touch_sens
+[ 39%] Built target __idf_esp_hal_pmu
+[ 40%] Built target __idf_esp_hal_gpio
+[ 40%] Built target __idf_soc
+[ 41%] Built target __idf_heap
+[ 42%] Built target __idf_log
+[ 43%] Built target __idf_hal
+[ 44%] Built target __idf_esp_rom
+[ 44%] Built target __idf_esp_common
+[ 47%] Built target __idf_esp_system
+[ 49%] Built target __idf_spi_flash
+[ 50%] Built target __idf_bootloader_support
+[ 51%] Built target __idf_esp_hal_ana_conv
+[ 51%] Built target __idf_esp_hal_i2s
+[ 52%] Built target __idf_esp_hal_wdt
+[ 52%] Built target __idf_esp_hal_timg
+[ 55%] Built target tfpsacrypto
+[ 58%] Built target mbedtls
+[ 59%] Built target mbedx509
+[ 66%] Built target builtin
+[ 66%] Built target p256m
+[ 66%] Built target everest
+[ 67%] Built target __idf_mbedtls
+[ 67%] Built target __idf_esp_driver_dma
+[ 68%] Built target __idf_esp_mm
+[ 69%] Built target __idf_esp_pm
+[ 69%] Built target __idf_esp_hal_uart
+[ 70%] Built target __idf_esp_driver_gpio
+[ 71%] Built target __idf_esp_security
+[ 72%] Built target __idf_efuse
+[ 73%] Built target __idf_esp_partition
+[ 73%] Built target __idf_app_update
+[ 74%] Built target __idf_esp_bootloader_format
+[ 74%] Building C object esp-idf/esp_app_format/CMakeFiles/__idf_esp_app_format.dir/esp_app_desc.c.obj
+[ 74%] Linking C static library libesp_app_format.a
+[ 74%] Built target __idf_esp_app_format
+[ 74%] Built target __idf_esp_hal_security
+[ 74%] Built target __idf_esp_hal_mspi
+[ 74%] Built target __idf_esp_hal_clock
+[ 74%] Built target __idf_esp_hal_gpspi
+[ 74%] Built target __idf_esp_stdio
+[ 74%] Built target __idf_xtensa
+[ 74%] Built target __idf_esp_hal_twai
+[ 74%] Built target __idf_espressif__esp_jpeg
+[ 74%] Built target __idf_esp_driver_gptimer
+[ 76%] Built target __idf_unity
+[ 75%] Built target __idf_esp_hal_ledc
+[ 76%] Built target __idf_esp_blockdev_util
+[ 77%] Built target __idf_esp_driver_spi
+[ 77%] Built target __idf_esp_driver_i2c
+[ 77%] Built target __idf_esp_driver_cam
+[ 78%] Built target __idf_console
+[ 78%] Built target __idf_esp_hal_mcpwm
+[ 79%] Built target __idf_esp_driver_dac
+[ 79%] Built target __idf_esp_hal_rmt
+[ 81%] Built target __idf_esp_driver_sdm
+[ 81%] Built target __idf_esp_hal_sd
+[ 81%] Built target __idf_esp_hal_pcnt
+[ 81%] Built target __idf_esp_hal_emac
+[ 81%] Built target __idf_esp_driver_twai
+[ 81%] Built target __idf_esp_hal_lcd
+[ 81%] Built target __idf_esp_driver_touch_sens
+[ 81%] Built target __idf_protobuf-c
+[ 82%] Built target __idf_esp_https_server
+[ 82%] Built target __idf_esp_mp9250
+[ 82%] Built target __idf_esp_hid
+[ 84%] Built target __idf_wear_levelling
+[ 84%] Built target __idf_perfmon
+[ 84%] Built target __idf_rt
+[ 85%] Built target __idf_spiffs
+[ 85%] Built target __idf_esp_driver_ledc
+[ 85%] Built target __idf_driver
+[ 86%] Built target __idf_cmock
+[ 86%] Built target __idf_esp_driver_pcnt
+[ 87%] Built target __idf_eps_nrf24l01
+[ 88%] Built target __idf_esp_driver_mcpwm
+[ 88%] Built target __idf_esp_driver_sdio
+[ 89%] Built target __idf_sdmmc
+[ 90%] Built target __idf_esp_driver_rmt
+[ 91%] Built target __idf_esp_lcd
+[ 91%] Built target __idf_esp_eth
+[ 92%] Built target __idf_protocomm
+[ 92%] Built target __idf_esp_driver_sd_intf
+[ 92%] Built target __idf_esp_driver_sdspi
+[ 95%] Built target __idf_espressif__esp32-camera
+[ 95%] Built target __idf_esp_local_ctrl
+[ 96%] Built target __idf_esp_driver_sdmmc
+[ 98%] Built target __idf_fatfs
+[ 98%] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/web_stream.c.obj
+[ 98%] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/contador_pessoas.c.obj
+[ 98%] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/contador.c.obj
+[ 98%] Linking C static library libmain.a
+[ 98%] Built target __idf_main
+[100%] Generating esp-idf/esp_system/ld/sections.ld
+[100%] Built target __ldgen_output_sections.ld
+[100%] Linking CXX executable contador_pessoas.elf
+[100%] Built target contador_pessoas.elf
+[100%] Generating binary image from built executable
+esptool v5.3.0
+Creating ESP32 image...
+Merged 3 ELF sections.
+Successfully created ESP32 image.
+Generated /home/joaopedro/Documentos/ufc/semestre_08/instrumetacao/projeto/esp32cam/contador_pessoas/build/contador_pessoas.bin
+[100%] Built target gen_contador_pessoas_binary
+[100%] Built target gen_project_binary
+contador_pessoas.bin binary size 0xe8820 bytes. Smallest app partition is 0x177000 bytes. 0x8e7e0 bytes (38%) free.
+[100%] Built target app_check_size
+[100%] Built target app

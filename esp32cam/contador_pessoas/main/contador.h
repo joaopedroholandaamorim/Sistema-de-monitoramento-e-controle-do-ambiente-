@@ -2,17 +2,16 @@
 #include <stdint.h>
 
 /*
- * Contador de pessoas leve para a ESP32-CAM (porta do contar.py validado no PC).
- * Trabalha em 80x60 (o quadro 320x240 e reduzido 4x) so com inteiros, sem malloc.
+ * Contador de pessoas leve para a ESP32-CAM (escala 0.20 - 64x48 pixels).
  */
 
-// Quadro de entrada (QVGA, grayscale) e resolucao de trabalho
+// Quadro de entrada (QVGA, grayscale) e resolucao de trabalho (64x48)
 #define CT_SRC_W 320
 #define CT_SRC_H 240
-#define CT_W     80
-#define CT_H     60
+#define CT_W     64
+#define CT_H     48
 
-// Linha diagonal em MILESIMOS da imagem (0..1000): fracao do contar.py x 1000
+// Linha diagonal em MILESIMOS da imagem (0..1000)
 #define CT_P1X 0
 #define CT_P1Y 0
 #define CT_P2X 1000
@@ -21,16 +20,16 @@
 #define CT_PORTA_X 200
 #define CT_PORTA_Y 50
 
-// Parametros do algoritmo (mesmos do contar.py)
-#define CT_BANDA          3    // zona morta ao redor da linha (px em 80x60)
-#define CT_LIMIAR         25   // diferenca minima de brilho
-#define CT_ALFA_NUM       5    // velocidade do fundo: 5/256 ~ 0.02
-#define CT_AREA_MIN       10   // area minima do blob (px em 80x60)
-#define CT_DIST_MAX       10   // deslocamento maximo do centroide por quadro (px)
-#define CT_FALTAS_MAX     5    // quadros sem ver um rastro antes de descarta-lo
+// Parametros do algoritmo (validados para escala 0.20 no contar.py)
+#define CT_BANDA          3    // zona morta ao redor da linha
+#define CT_LIMIAR         20   // diferenca minima de brilho
+#define CT_ALFA_NUM       1    // velocidade do fundo: 1/256 ~ 0.0039
+#define CT_AREA_MIN       30   // area minima do blob (px em 64x48)
+#define CT_DIST_MAX       20   // deslocamento maximo do centroide por quadro (px)
+#define CT_FALTAS_MAX     6    // quadros sem ver um rastro antes de descarta-lo
 #define CT_AQUECIMENTO    15   // quadros iniciais (entrada vazia) para montar o fundo
-#define CT_LUZ_GLOBAL_PCT 40   // % da imagem mudando = mudanca de luz, nao pessoa
-#define CT_AREA_PESSOA    0    // area de 1 pessoa (px); 0 = cada blob conta 1
+#define CT_LUZ_GLOBAL_PCT 45   // % da imagem mudando = mudanca de luz global
+#define CT_AREA_PESSOA    750  // area de 1 pessoa em 64x48; para dividir grupos colados
 
 typedef struct {
     int32_t entradas;
@@ -43,5 +42,5 @@ typedef struct {
 void contador_init(void);
 void contador_processar(const uint8_t *quadro_gray_320x240);
 void contador_zerar(void);        // zera entradas e saidas
-void contador_recalibrar(void);   // refaz o fundo (deixe a entrada vazia ~2 s)
+void contador_recalibrar(void);   // refaz o fundo
 contador_estado_t contador_estado(void);
