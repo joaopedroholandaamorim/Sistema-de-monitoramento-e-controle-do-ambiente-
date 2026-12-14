@@ -1,0 +1,6 @@
+## Dependências gerenciadas (baixadas pelo IDF Component Manager no 1º build -- precisa de internet)
+dependencies:
+  ## No ESP-IDF 6.x o ESP-MQTT deixou de fazer parte do IDF
+  espressif/mqtt: "*"
+  ## No ESP-IDF 6.x o cJSON também deixou de fazer parte do IDF (usado p/ ler a contagem de pessoas)
+  espressif/cjson: "^1.7.19"

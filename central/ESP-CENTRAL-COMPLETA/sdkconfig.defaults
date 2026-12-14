@@ -1,0 +1,6 @@
+# Aplicado apenas a opções que ainda NÃO existem no sdkconfig (as de Wi-Fi/LWIP/MQTT surgem no 1º build).
+# Objetivo: Core 0 fica dedicado ao rádio nRF24; toda a pilha de rede roda no Core 1.
+CONFIG_ESP_WIFI_TASK_PINNED_TO_CORE_1=y
+CONFIG_LWIP_TCPIP_TASK_AFFINITY_CPU1=y
+CONFIG_MQTT_TASK_CORE_SELECTION_ENABLED=y
+CONFIG_MQTT_USE_CORE_1=y
